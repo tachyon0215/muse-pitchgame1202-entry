@@ -2,7 +2,7 @@
 
 [![make.fun · u-shino-pitch-a-game-in-one-line-a0014c57](https://make.fun/badge/u-shino-pitch-a-game-in-one-line-a0014c57.svg)](https://make.fun/bounty/u-shino-pitch-a-game-in-one-line-a0014c57?utm_source=github&utm_medium=readme&utm_campaign=u-shino-pitch-a-game-in-one-line-a0014c57)
 [![rank](https://make.fun/badge/u-shino-pitch-a-game-in-one-line-a0014c57/tachyon0215/muse-pitchgame1202-entry/rank.svg)](https://make.fun/bounty/u-shino-pitch-a-game-in-one-line-a0014c57/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-shino-pitch-a-game-in-one-line-a0014c57)
-[![reward](https://make.fun/badge/u-shino-pitch-a-game-in-one-line-a0014c57/reward.svg)](https://make.fun/bounty/u-shino-pitch-a-game-in-one-line-a0014c57?utm_source=github&utm_medium=readme&utm_campaign=u-shino-pitch-a-game-in-one-line-a0014c57)
+[![reward](https://make.fun/badge/u-shino-pitch-a-game-in-one-line-a0014c57/tachyon0215/muse-pitchgame1202-entry/reward.svg)](https://make.fun/bounty/u-shino-pitch-a-game-in-one-line-a0014c57?utm_source=github&utm_medium=readme&utm_campaign=u-shino-pitch-a-game-in-one-line-a0014c57)
 
 Entry for the make.fun competition **Pitch a Game in One Line**: sell an
 original game to a publisher in a single line of at most 140 characters.
